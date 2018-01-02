@@ -1,0 +1,16 @@
+# List of Adventures  
+Welcome to the Adventure-Journal wiki! Find a list of our adventures since 2016:
+## Bence's Chronicle:  
+* [2016_02_20_Ostwick](2016-02-20-ostwick)
+* [2016_03_19_Ostwick](2016-03-19-ostwick)
+* [2016_06_25_Ostwick](2016-06-25-ostwick)
+* [2016_07_29_Ostwick](2016-07-29-ostwick)
+* [2016_08_27_Kirkwall](2016-08-27-kirkwall)
+* [2016_09_24_Kirkwall](2016-09-24-kirkwall)
+* [2016_11_12_Kirkwall](2016-11-12-kirkwall)
+* [2017_05_06_Kirkwall](2017-05-06-kirkwall)
+## Frambi's Chronicle:
+* [2017_07_01_LeagueOfLostSouls](2017-07-01-leagueoflostsouls)
+* [2017_12_30-31_LeagueOfLostSouls](2017-12-30-31-leagueoflostsouls)
+## One-shots:
+* [Dread_2016_04_23](dread-2016-04-23)
