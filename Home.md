@@ -12,6 +12,7 @@ Welcome to the Adventure-Journal wiki! Find a list of our adventures since 2016:
 ## Frambi's Chronicle:
 * [2017_07_01_LeagueOfLostSouls](2017-07-01-leagueoflostsouls)
 * [2017_12_30-31_LeagueOfLostSouls](2017-12-30-31-leagueoflostsouls)
-* [2018_05_18_LeagueOfLostSouls](2018-05-18-leagueoflostsouls)
+* [2018_03_XX_LeagueOfLostSouls](2018-03-xx-leagueoflostsouls)
+* [2018_05_22_LeagueOfLostSouls](2018-05-22-leagueoflostsouls)
 ## One-shots:
 * [Dread_2016_04_23](dread-2016-04-23)
