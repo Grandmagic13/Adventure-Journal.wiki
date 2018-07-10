@@ -1,4 +1,4 @@
-#In progress
+# In progress
 
 Miután elástam a hajam egy részét, Arne megkért hogy vágjam le a szakállát, illetve a haját. Sokat morfondíroztam rajta, hogy hagyjak -e egy kis babahajat a feje búbján a vicc kedvéért, de végül inkább csak beledörzsöltem egy kis hajnövesztőszert hogy ne tartson sokáig, míg a rozsomák visszanyeri a bundáját. Miután végeztünk megjelent előttem egy darkspawn, amit diadalmasan le is győztem. Jutalmul Arne felpofozott...Ezután észak-keletnek vettük az irányt, mely a mély utakon keresztül vezetett.  
 
