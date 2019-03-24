@@ -3,3 +3,8 @@ Hállo? Hállo! A nagy felhajtás közben megmentettem egy elf ügyetlen szolgá
 Elsőként érkeztem a főbejárathoz, de idővel megérkezett 4-es (avagy *Szöszi, a wyvern-lovagló picsa*, ahogyan mostanság szeretem becézni). Az eredeti frizurámat restaurálni hivatott csodaszer alapanyagainak potenciális tojóját még mindig nem tudta kellő modorra nevelni... Esküszöm, ha készül a tojásaiból főzet, élvezni fogom minden kenetét a selejtesre formált frizurámon :triumph: . Amíg *Szösszös* visszavitte hárpiáját kenneljébe, megérkezett a tetovált fejű buflák is kezében egy többé-kevésbé széttrancsírozott templarral. Bár nem őrzök túl sok szimpátiát szívemben a Chantry éber őrei iránt, a tiszteletet parancsoló páncélba felöltöztetett szent katona jobban hasonlított egy frissen felbontott konzerv-falatra *Wyvernhold* kezében mintsem hajdani önmagára. Ez már önmagában is enyhe aggodalomra adna okot részünkről, de ami utána következett még inkább beleégett a retináimba (főleg hogy nem is pisloghattam közben...) A "behatoló" említésére *Brútusz* egyenesen kitépte a nyomorult hulla lábát a helyéről, majd behajította a vulkánba! Erre reakcióképpen azonnal utánahajítottam a lábát (mármint... előre is elnézést szerencsétlen családjától, de nincs hátborzongatóbb annál, mint amikor egy nagytermetű sárkány állkapcsos ősember mellett ott pihen jól nevelten egy sejtelmesen letépett láb. Meg egyébként sem volt szép látvány. ) Miután *Szőkaerys, mother of wyverns* visszatért, lendületből odadobott egy malacot *Sárkánypofának* aki aztán úgy ásta bele arcát a nyomorult állatba, mint az örökbefogadott éhező árva a vattacukorba élete első karnevál kirándulásán.
 
 ---
+
+---
+Hállo? Hállo! *Beningus*, ott vagy? Hallasz engem???  
+...   
+Oh, a francba! __Ez az *eljegyzési* gyűrűm!__
