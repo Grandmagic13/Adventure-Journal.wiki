@@ -7,4 +7,4 @@ Elsőként érkeztem a főbejárathoz, de idővel megérkezett 4-es (avagy *Szö
 ---
 Hállo? Hállo! *Beningus*, ott vagy? Hallasz engem???  
 ...   
-Oh, a francba! __Ez az *eljegyzési* gyűrűm!__
+Oh, az Alkotó szerelmére! __Ez az *eljegyzési* gyűrűm!__
