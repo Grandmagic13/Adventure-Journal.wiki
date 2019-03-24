@@ -5,6 +5,6 @@ Elsőként érkeztem a főbejárathoz, de idővel megérkezett 4-es (avagy *Szö
 ---
 
 ---
-No, már egy ideje mesélem a történteket, hállo, hállo? *Beningus*, ott vagy? Hallasz engem???  
-...   
-Oh, az Alkotó szerelmére! __Ez az *eljegyzési* gyűrűm!__
+[//]: # (No, már egy ideje mesélem a történteket, hállo, hállo? *Beningus*, ott vagy? Hallasz engem???  )
+[//]: # (...   )
+[//]: # (Oh, az Alkotó szerelmére! __Ez az *eljegyzési* gyűrűm!__  )
