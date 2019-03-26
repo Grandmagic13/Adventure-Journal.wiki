@@ -10,6 +10,10 @@ Utunk Denerim felé vezet, ahol majd megszállunk egy-két éjszakára, hogy bet
 Mindeközben egy pár rabló úgy gondolta jó ötlet bokorként közelebb lopózni a vagonhoz, azonban nem számoltak vele, hogy Tantervale lovag-úrnője, Ella De Camora is velünk utazik, hogy ellássa a bajukat! Megjegyezném, elképesztő szerencsével, ugyanis - bár tanulmányoztam az időjárás különféle jelenségeit - olyan céltudatos gömbvillám csapott a csata közepén a rablókba, amilyet még sosem láttam. Bárcsak létezne valamiféle önműködtető dwarf-készítette festőgépezet ami meg tudta volna örökíteni a pillanatot egy gyors festménnyel...a Thedas Csodáiban egy vagyont fizettek volna érte. A csapás után az ellenségek meg is adták magukat, s az úrnő, miután kiütötte őket, későbbi kihallgatásra Kikötözte őket egy fához. A grófnő társai eléggé megbízhatnak benne, hisz a kopasz olyannyira nem érezte szükségét, hogy közbelépjen, hogy a legtermészetesebb módon eliszkolt pislantani egyet. Furcsa brigád ez. Viszont hallva, hogy elhúzódik a dulakodás a medvével, végül ő is bement a susnyásba. Amikor ketten visszatértek, úgy tűnt mintha valami új élménnyel gazdagodtak volna, de akármennyit is kérdezgettük őket, a kopasz csak annyit válaszolt vállvonva, hogy "Szimplán nem tudtam, hogy van egy ilyen oldala is - rámutatva a göndör hajúra - és ez így meglepett."<sup><b>1</b></sup>
 
 ---
+
+Egy kellően hátborzongató beszélgetés és sikertelen barátkozási kísérlet után a *Melákkal*, melyben elmesélte hogy mennyire élvezte megölni a wyvernt amiért kitüntették tetoválásával, megérkeztek véndégeink: Otília, *Wyvernhold* két szürke másolata és
+
+---
 [//]: # (No, már egy ideje mesélem a történteket, hállo, hállo? *Beningus*, ott vagy? Hallasz engem???  )
 [//]: # (...   )
 [//]: # (Oh, az Alkotó szerelmére! __Ez az *eljegyzési* gyűrűm!__  )
