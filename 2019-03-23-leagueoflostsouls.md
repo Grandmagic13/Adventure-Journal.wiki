@@ -11,7 +11,9 @@ Mindeközben egy pár rabló úgy gondolta jó ötlet bokorként közelebb lopó
 
 ---
 
-Egy kellően hátborzongató beszélgetés és sikertelen barátkozási kísérlet után a *Melákkal*, melyben elmesélte hogy mennyire élvezte megölni a wyvernt amiért kitüntették tetoválásával, megérkeztek véndégeink: Otília, *Wyvernhold* két szürke másolata és
+Egy kellően hátborzongató beszélgetés és sikertelen barátkozási kísérlet után a *Melákkal*, melyben elmesélte hogy mennyire élvezte megölni a wyvernt amiért kitüntették tetoválásával, megérkeztek véndégeink: *Otília*, *Wyvernhold* két szürke, szarvas másolata és két tevinteri... Ha jól vettem ki magas rangúak. Miután felkísértük a vendégeket, *Fősebnagy* a helyünkre intett minket a nagyra gyúrt barbárklónokkal együtt. Miután *számos* barátaim (érted hahha *számos!*) útjukra tértek, csak a *Barbárfivérek* maradtak őrizni az ajtót. Gyorsan megkerestem a kis cselédet, akivel sikerült összebarátkoznom és megkértem hogy vendégelje meg nagyra nőtt barátainkat egy kis vendégfalattal. Pár pillanat múlva enyém lett a terep, rá is tapaszthattam fülemet az ajtóra :v:   
+Úgy tűnt mintha *Ozymandiánusz* tevinteri tanácsosaival beszélt volna arról, hogy *Bifidus*<sup><b>2</b></sup> és tanítványa, *Beningus* tudják róla, hogy életben van. Ebből arra következtetnék, hogy Tevinterben lehet, hogy halottnak hiszik? Hmm... Minden esetre az édes pillanatot megszakította *Otília* realizációja, aki megtudván hogy Eckhard a fogdában van azonnali felháborodásban tört ki. Ez volt a jelem az indulásra. Lefelé. Eckhardhoz.  
+
 
 ---
 [//]: # (No, már egy ideje mesélem a történteket, hállo, hállo? *Beningus*, ott vagy? Hallasz engem???  )
@@ -21,3 +23,4 @@ Egy kellően hátborzongató beszélgetés és sikertelen barátkozási kísérl
 ---
 __LÁBJEGYZET__
 1.  *Benignus megtudja Magnusról, hogy Reaver.*
+2.  *Livius*
