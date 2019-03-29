@@ -24,6 +24,7 @@ Oh, az Alkotó szerelmére! __Ez az *eljegyzési* gyűrűm!__
 ---
 
 Drága naplóm!  
+Itt megint én, Rolf. Hehe. Nagy meglepetés, mi? Ki más is lehetne...  
 Egyre furább a kopasz fazon, olykor észreveszem, hogy magában beszél, mint például a mai napon is! Mielőtt kihallgatták volna a megkötözött rablókat, esküdni mernék, hogy bal kezét a füle mellé téve mintha magában beszélgetett volna. Egyre rosszabb előérzetem van ezzel a figurával kapcsolatban...
 
 [//]: # (Elmondtam Eckhardnak hogy kibékítem *Otíliával* és magam mellé állítom. Holtak királynője hol van, és elmondom *Beningusnak* )
