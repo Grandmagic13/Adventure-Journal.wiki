@@ -20,7 +20,7 @@ Miután egyre jobban helyükre kezdtek hullani a darabok, gondoltam *értesítel
 
 ---
 
-Drága naplóm!
+Drága naplóm!  
 Egyre furább a kopasz fazon, olykor észreveszem, hogy magában beszél, mint például a mai napon is! Mielőtt kihallgatták volna a megkötözött rablókat, esküdni mernék, hogy bal kezét a füle mellé téve mintha magában beszélgetett volna. Egyre rosszabb előérzetem van ezzel a figurával kapcsolatban...
 
 [//]: # (Elmondtam Eckhardnak hogy kibékítem *Otíliával* és magam mellé állítom. Holtak királynője hol van, és elmondom *Beningusnak* )
