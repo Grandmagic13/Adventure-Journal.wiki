@@ -29,11 +29,10 @@ Egyre furább a kopasz fazon, olykor észreveszem, hogy magában beszél, mint p
 Kis csapatunk kihallgatta a rablókat és kiderült hogy megtorlók lettek volna az előző banda felszámolásáért. Elvileg a "7-es" parancsaira, aki a Denerim-i *Gyöngy* nevű bordályházban találkozott velük kiadni parancsaikat... Ahh, a *Gyöngy*, igen... Pompás hely, ha érmék terén van mitől megszabadulnia az embernek. Ugyanakkor vigyázzatok, a törp fogazik...  
 Újdonsült információink tudatában még inkább Denerim felé vettük az irányt. Útban odafele egyszer a kopasz (nem tudom miért vagyok ennyire elfoglalva vele) egyszer csak, mintha valami rémálomból riadt volna fel, de többszöri unszolásra sem osztotta meg velünk, hogy mit látott ami ennyire meglepetésként érte.<sup><b>5</b></sup> 
 Az út további része eseménytelenül telt, hamar elértük Denerim kapuit. A bejutás is relatíve zökkenőmentes volt, leszámítva hogy enyhén gyanakodtak a páncélunkra, aki hatalmas csuklyát magára öltve rosszullétet és hányingert tettetett. A városőrök nem tudván, mitévők legyenek a helyzettel, inkább beengedtek minket, hisz ki tudja milyen betegsége lehet annak a nagydarabnak, ha az még őt is így ledönti. Ez után elváltak útjaink egy időre, tudtommal Ella kisasszony és kopaszék valami virágárust emlegettek (furcsa választás egy ilyen vegyes csapatnak).<sup><b>6</b></sup>  
-Miután a csapat ismét egyként mozgott, megérkeztünk a *Meggyötört Nemesbe*, mely a főváros fogadója. Miután a kisasszony és a külföldiek kibéreltek nekünk két nagyobb szobát, mi elindultunk felfele, alvóhelyeinkre. Azonban esküdni mernék rá hogy *Kopasz úrt* még beszélgetni láttam a kocsmárossal.<sup><b>7</b></sup>   
+Miután a csapat ismét egyként mozgott, megérkeztünk a *Meggyötört Nemesbe*, mely a főváros fogadója. A kisasszony és a külföldiek kibéreltek nekünk két nagyobb szobát, s mi elindultunk felfele a páncél kíséretében, alvóhelyeinkre. Azonban esküdni mernék rá hogy *Kopasz úrt* még beszélgetni láttam a kocsmárossal.<sup><b>7</b></sup>   
 
 ---
 
----
 __LÁBJEGYZET__
 1.  *Benignus megtudja Magnusról, hogy Reaver.*
 2.  *Livius*
