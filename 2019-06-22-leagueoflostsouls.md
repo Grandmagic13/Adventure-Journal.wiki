@@ -1,1 +1,36 @@
-.
+### Mélyutak
+Galeazzoék elértek egy teremszerűséghez, melyből három ajtó vezet tovább:
+* A jobboldaliból moraj
+* A középsőn karmolásnyomok
+* A baloldaliról semmit nem tudtak eldönteni
+
+Alaposabban megvizsgálva, a jobb ajtón egyértelműen látszott, hogy valaki fáklyával haladt el. Ahogy tovább indulnak ezen az ajtón, a járat megremeg. Az egyik qunari lábnyomokat vesz észre a földön, Galeazzo alaposabban szemügyre véve meglátja, hogy emberi nyomok azok, nem darkspawn-é.
+
+Kis idővel egy lávafénnyel megvilágított teremhez érnek, melyben egy díszes ajtót találtam. Az ajtóra ez van írva: "a jelszó: én". Ezt elolvasva, kisvártatva egy kőarc fordult ki az ajtóból, s a következőt kérdezte:
+
+> "Mi a jelszó?"
+
+Sajnos a csapatnak nem sikerült jó választ adnia, s az arc visszafordult.
+
+Továbbmenve egy szakadékhoz értek, a szakadék két oldalát pallók hidalták át, a túlsó oldalt fényt láttak a járatból kiszűrődni. A pallókra ráállva érezhetővé vált, hogy elég rozoga konstrukcióval van dolguk, így Galeazzo meggyőzte az ikreket egy kis illatos olajért cserébe, hogy repüljenek át csapatostul a másik oldalra. A túloldalt leszállva 4-es megvető pillantást vetett Galeazzora, majd hozzátette, hogy az olaj miatt legalább két hétig nem fogja tudni őket rávenni a fürdésre!
+
+A szakadék túloldaláról fáklyasor vezetett tovább, melyből nemsokára üvöltés hallatszott. A csapat haladt tovább, viszont most már a fegyvereiket is előkészítették. A folyosó egy hatalmas járatba torkollott kőajtó bejárattal. 4-est és Galeazzot az előrelopakodás után a következő kép fogadta:
+A páncél szörny egy ogréval küzdött! Kisvártatva az eredmény egyértelművé vált: a páncél, felmászva az ogréra, nemes egyszerűséggel széttépte azt, majd a dögöt bevonszolta egy járatba. Mivel több járat is volt, a csapat úgy döntött, hogy ez egy remek alkalom számukra, hogy a szörny elé vágjanak, míg az az ogréval van elfoglalva.
+
+***
+
+### Denerim
+> "Jöhetnek hátulról, elölről, én mindenképpen beengedem őket."
+<br><i>Lucia</i>
+
+Beni a gyűrűn keresztül kapta az infót, hogy jönnek a többiek és hogy a szörny elszabadult!!! A többiek továbbra is fűzik Luciát, hogy segítsen nekünk. Én máshogy fűzném...
+
+Lucia végül beadja a derekát, de szívességért szívességet vár. Hogy segíthessen nekünk, szüksége van különféle scrollokra és könyvekre, melyek az elkobzott hajóján, az Aranyos Lucy-n vannak. Emellett Lucia fülembe súgta, hogy nem fog megfeledkezni az én jutalmamról sem!! Több sem kellett, azonnal elindultam egymagam az Aranyos Lucy felé!! Persze Beni a ház bejáratánál utolért és szabotálta szent küldetésemet azzal az indokkal, hogy várjam meg őket is.
+
+A csapatom többi tagjához egy 40-es körüli férfi csatlakozott, sötétkék heavy leather armorban, amin egy Cetus minta díszelgett. Ezt persze mi is egyből kiszúrtuk és egy nyugodtabb pillanatban majd ki kell róla faggassuk. Addig is rálicitáltam a páncéljára; megmutattam neki a tetoválásomat!
+
+Körülbelül fél óra séta után a Pearl-höz értünk, amitől nem messze, befordultunk egy sikátorba, ahol egy férfival találkoztunk. Cetus páncélos kísérőnk odaadott neki egy teli zsákot, melyért cserébe egy díszes lyrium üvegcsét kapott, a nyakán levelekkel, a kupakján rózsafejjel díszítve. Mint kiderült ezt az embert Phillipnek hívták, egy lecsúszott templar, akinek nem igazán elég az a lyrium, amit a kör ad, így próbál kis pluszhoz hozzájutni. Kérdeztü, az Aranyos Lucy-ról is, ismerte a hajót, nagyjából elmondta, hogy merre találjuk. Indulás előtt Beni úgy gondolta, hogy bizniszel ő is vele egy kis lyrium-ot. Sajna az alkudozás nem az erőssége, de picivel olcsóbban azért sikerült hozzájutnia egy kis illegális lyrium potihoz. Emellett lerendezte vele azt is, hogy philactériát készítsen nekünk, ha khm, meglesz az a bizonyos fiola vér. Épp hogy indulni készültünk volna, Philipp is épp belőtte magát lyriummal, amikor halljuk, hogy valaki befordul a sikátorba. Gyorsan visszahúzódtunk a falakra vetülő sötétségbe. Ahogy közelebb ért, láttuk, hogy egy törp az, Phillipnek valami ismerőse. A beszélgetésüket kihallgatva megtudtuk, hogy a Lucyról valaki lyriumot terjeszt, ezzel belerondítva az ő bizniszükbe. Phillip megkapta a feladatot, hogy iktassa ki azt, aki emögött van. Hogy is mondjam...Beni nem épp a bújkálási tudományáról ismert, s a csillogós kopasz fejét a törp jól ki is szúrta, bár ezt ennek ellenére nem zavartatta magát.
+
+Mivel Phillip is ugyanarra haladt, mint mi, úgy döntöttünk, hogy követni fogjuk őt. Lehet, hogy a sok lyrium-tól, de nagyon durván nem vette észre, hogy megyünk utána. Még Beni sem buktatott le minket! Valahogy úton útfélen egy helyi semmittevő részeg szólt be neki, hogy "micsoda kis követő bizottsága van", akkor esett le neki, hogy mi bizony a háta mögött jöttünk végig. Mindenesetre megegyeztünk abban, hogy amíg egyikőnk sem tapos a másik lábára, addig mehetünk a hajóhoz együtt is. Neki a kapitány kell, nekünk meg a szajré a hajón! 
+
+***
