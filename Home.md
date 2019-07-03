@@ -25,5 +25,6 @@ Welcome to the Adventure-Journal wiki! Find a list of our adventures since 2016:
 * [2019_03_23_LeagueOfLostSouls](2019-03-23-leagueoflostsouls)
 * 2019_04 **`NO RPG`** 
 * [2019_05_11_LeagueOfLostSouls](2019-05-11-leagueoflostsouls)
+* [2019_06_22_LeagueOfLostSouls](2019-06-22-leagueoflostsouls)
 ## One-shots:
 * [Dread_2016_04_23](dread-2016-04-23)
