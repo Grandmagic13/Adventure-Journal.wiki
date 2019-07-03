@@ -42,3 +42,25 @@ Ez a bizonyos járat felfele vezetett, majd visszanyílt az eredeti terembe, pá
 A harc hangjait hallva Galeazzo elkezd futni, tőrjeit kikészíti, viszont a nagy sietségben nem veszi észre a kifeszített kötelet, s ezen felbukva megkondul a csapda; erre egy shriek fel is figyel, ráüvölt, majd felé veszi az irányt. A harcból szerencsére Galeazzo kerül ki győztesen, a shriek-et addig döfködve tőrjeivel, míg az ki nem leheli utolsó lehelletét. A shriek-en túllépve észreveszi a hurlock alpha-t. Hogy az alpha figyelmét elterelhesse, s mögé lopakodhasson, Galeazzo belemarkol a shriek kifolyt belsőségeibe, majd azokat a hurlock alpha fölött eldobja, hogy az arra figyeljen. A dobás végül egy hurlock fején landol, de ennek ellenére is sikerült a hurlock alphát meglepnie: a két tőre már szaladt is bele a hurlock alpha hátába, jó nagyot sebezve ezzel rajta! A hurlock alpha felé fordul, az igazi harc most veszi kezdetét! Galeazzo rendesen sorozza a szörnyet, be-betalálva, kisebbeket, nagyobbakat sebezve, ezzel az alphát egyre inkább dühítve. Dühvel tüzelt csapásai elől Galeazzo elegánsan kitáncol. Az alphából már rengeteg seben keresztül ömlik a vér, s Galeazzo dirty fighting-gal próbálkozik. Ez sajna nem jön össze; a hurlock alpha visszavág, tetemeset sebezve Galeazzoba! Csapás csapást követ, de végezetül Galeazzo tőre a szörny koponyájában végzi! A hurlock alpha és Galeazzo is a földre zuhannak. Az alpha holtan, Galeazzo pedig a kimerültségtől, majd kisvártatva int Oliviának, hogy elintézte az alphát! Eközben természetesen a többiek sem voltak restek, Olivia szórta a spelleket, a qunarik is döngölték a darkspawnokat rendesen. Pár perc elteltével újra elcsendesedik a terem és mindenki kifújhatja magát.
 
 ***
+
+### Denerim
+Megérkeztünk az Aranyos Lucy-hoz. Szó se róla, ez a hajó valóban méltó újdonsült úrnőmhöz, Luciához! A hajó testét gyönyörű aranyozott feliratok díszítik, orrát pedig egy Luciát mintázó sellő tartja. Felsétálunk a hajóra, senkit sem látunk a fedélzeten. Kisvártatva viszont megérkezik "kis barátom", a seftes, aki a hajós melót rám akarta sózni pár órával ezelőtt. Azonnal köszöntöm is:
+> "Több vagyok mint a nemesek!"
+
+Hiába minden igyekezetem, amint meglátja Phillipet, hozzánk szegezi a kérdést, hogy ő mit keres itt. Phillipnek sem kellett több, azonnal torkon ragadva megemeli és elkezdi faggatni a lyrium-bizniszről. Én egyből próbálok közbeavatkozni. Azt se tudom, mi ennek a szerencsétlennek a neve, aztán itt előttem fog megfulladni. Mint utólag megtudtam, Jack-nek hívják. Azt válaszolja Phillipnek, hogy ő semmit lyrium-ról nem tud! A pár órával ezelőtti jóindulatát viszonozva, most én adtam meg neki élete ajánlatát! Dönthet, vagy azonnal eltűnik innen és shoa többet nem jön vissza a hajóra, vagy nemes egyszerűséggel meghal itt és most. 
+
+> Jack az életet választotta.
+
+Míg Phillip Jack-et fojtogatta, Beni talált egy ajtót, ami feltehetőleg a kapitányi részleghez vezet, viszont azt is felfedezve, hogy furcsa rúnákkal van védve az ajtó. Szegény kapitány, hiába ment a végletekig az ajtó bebiztosításával, én lyukat vájtam magunknak a pallosommal az ajtó melletti falécből összetákolt falba és ott mentünk be. A szobába belépve különféle papírokat és könyveket találunk, melyekről Beni megállapította, hogy páncélokkal kapcsolatos legendákat és írásokat tartalmaznak. Mindeközben Eli egy "lyrium pénz"es feliratú zsákocskát talált, amit gyorsan és ügyesen el is rejtett a templar elől. Hmm, vajon mennyit kaszálhatott a kapitány a kis mocskos lyrium üzleteléssel?
+
+Magányunk nem tartott sokáig: hangokat hallottunk kintről. Kinéztem és megláttam...Jack, a patkány volt az, aki hozta a csürhét, majd ezt mondta: "Itt vannak kapitány."
+
+A harc kezdetét vette. Beniben valami nagyon túltenghetett, mert a chain lightning-ja hatására az egyik kalóz szó szerint leolvadt és ezen felül meg Beni lángra gyulladt!! Engem a düh és csőlátás vezérelt és csakis Jack-re tudtam összpontosítani, elkezdtem rohanni felé, a hajón keresztül, át a pallón, egyenesen az út felé, ahol állt. "Megmondtam, hogy vagy eltakarodsz innen, vagy meg fogsz dögleni!" üvöltöttem, majd felnyitottam Jack testét a kardommal.
+
+> Tévedtem...Jack a halált választotta.
+
+A többiek sem unatkoztak, Eli az árbócoszlopot tartó kötelet elvágta, hogy nekicsapódjon a kalózoknak, de sajnos a qunari megfogta. Phillip a kapitányt szemelte ki magának, eközben Eli elkezdte csapni a qunarit, minek hatására az a fájdalomtól elengedte az árbócot. Eközben a qunariba Beni is belevágott pár arcane lance-et.
+A kalózok hullottak. Mindenki szépen sorban. Elesett a Qunari és a kalóz kapitány is! Phillip ezt követően, dolgát bevégezve, fogta magát és lelépett, Beninek még odaszólt, hogy tudja hol keresse őt, ha meglesz a filaktéria.
+
+A hajót jobban átkutatva találtunk valakit lent megkötözve. Nem igazán értettük, hogy mit akar nekünk mondani, ezt hallottuk csupán: "Hnn hmmm muhhh hmm"
+Mikor lekerült a szájáról a rongy, így szólt: "Én vagyok az, Arne, te nyomorult! Hát nem ismersz fel?!"
